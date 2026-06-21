@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>父亲节礼物问卷</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <h1>父亲节秘密问卷</h1>
+      <p class="hint">请选择“是”，让这份礼物成为对您最温暖的祝福。</p>
+
+      <form id="surveyForm" class="survey-form">
+        <div class="question" data-index="0">
+          <p>Q1: 您是一位父亲吗？</p>
+          <label class="option"><input type="radio" name="q0" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q0" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="1">
+          <p>Q2: 您近几日的状态好吗？</p>
+          <label class="option"><input type="radio" name="q1" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q1" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="2">
+          <p>Q3: 您觉得您作为父亲，有使命感吗？</p>
+          <label class="option"><input type="radio" name="q2" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q2" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="3">
+          <p>Q4: 您觉得您身上的使命沉重吗？</p>
+          <label class="option"><input type="radio" name="q3" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q3" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="4">
+          <p>Q5: 您觉得您的生活会因为你成为父亲而美好吗？</p>
+          <label class="option"><input type="radio" name="q4" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q4" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="5">
+          <p>Q6: 您为您现在所拥有的一切而感到骄傲吗？</p>
+          <label class="option"><input type="radio" name="q5" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q5" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="6">
+          <p>Q7: 您为您的孩子而骄傲吗？</p>
+          <label class="option"><input type="radio" name="q6" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q6" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="7">
+          <p>Q8: 您会用您的一生一世守护在您的家人身边吗？</p>
+          <label class="option"><input type="radio" name="q7" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q7" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="8">
+          <p>Q9: 如果生活给您一次重击，您还会重新爬起，与家人再次并肩反抗吗？</p>
+          <label class="option"><input type="radio" name="q8" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q8" value="no" disabled /> 否</label>
+        </div>
+        <div class="question" data-index="9">
+          <p>Q10: 您愿意收下这份礼物，并永远做我的超级英雄吗？</p>
+          <label class="option"><input type="radio" name="q9" value="yes" checked /> 是</label>
+          <label class="option disabled"><input type="radio" name="q9" value="no" disabled /> 否</label>
+        </div>
+        <button type="submit" class="submit-btn">提交问卷</button>
+      </form>
+    </section>
+
+    <section id="result" class="result hidden">
+      <div class="fireworks-area">
+        <canvas id="fireworksCanvas"></canvas>
+      </div>
+      <div class="poem-card">
+        <h2>给我最爱的父亲</h2>
+        <p>您是我生命里最温暖的光，</p>
+        <p>在风雨里为我撑起一片晴朗。</p>
+        <p>每一次拼搏都为家人照亮，</p>
+        <p>每一次归来都把爱深埋在心上。</p>
+        <p>愿您永远是那无畏的英雄，</p>
+        <p>愿这份礼物陪您度过幸福的时光。</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
